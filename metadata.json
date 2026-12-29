@@ -1,0 +1,6 @@
+{
+  "name": "ClawLab",
+  "description": "Custom BGMI control layout builder, safe touch recording studio, and locked-layout click accuracy analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

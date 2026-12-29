@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClawLab</string>
+    <string name="tagline">Layout Builder &amp; Click Analyzer</string>
+    <string name="overlay_channel_name">Floating Control Panel</string>
+    <string name="overlay_channel_desc">Keeps the ClawLab floating control panel available while practicing or switching apps.</string>
+    <string name="overlay_notification_title">ClawLab Floating Panel Active</string>
+    <string name="overlay_notification_idle">Ready to record clicks. Tap to return to ClawLab.</string>
+    <string name="overlay_notification_recording">Session active — %1$d taps recorded.</string>
+    <string name="fgs_special_use_desc">User-initiated floating control panel for custom touch-layout practice and session control.</string>
+    <string name="action_create_layout">Create Layout</string>
+    <string name="action_view_analysis">View Analysis</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_start">START</string>
+    <string name="action_stop">STOP</string>
+    <string name="action_save_analysis">SAVE ANALYSIS</string>
+    <string name="action_minimize">MINIMIZE</string>
+    <string name="action_close">CLOSE</string>
+    <string name="action_save_layout">Save Layout</string>
+    <string name="action_edit_layout">Edit Layout</string>
+    <string name="action_launch_floating">Floating Panel</string>
+    <string name="action_practice_capture">Practice &amp; Record</string>
+    <string name="section_saved_layouts">My Saved Layouts</string>
+    <string name="section_recent_sessions">Saved Analysis Sessions</string>
+    <string name="layout_locked_badge">LAYOUT LOCKED — READ ONLY</string>
+    <string name="privacy_notice_title">Android Touch Security &amp; Account Safety</string>
+    <string name="privacy_notice_body">Android does not allow a normal floating overlay to read raw X/Y touch coordinates sent to another foreground app like BGMI, and ClawLab intentionally does not use Accessibility APIs, root, or game memory access to keep your account safe. Record exact click coordinates inside the full-screen Practice Canvas over your exact saved layout, or keep the Floating Panel above your game as a lightweight timer and quick-launch companion.</string>
+</resources>
