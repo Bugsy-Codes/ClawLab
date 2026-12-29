@@ -4,7 +4,7 @@
 
 ## Download APK
 
-> **Replace `Bugsy-Codes` and `ClawLab` below with your GitHub username and repo name.**
+
 
 - [**⬇️ Download Latest APK (GitHub Releases)**](https://github.com/YOUR_USERNAME/ClawLab/releases/latest)
 
