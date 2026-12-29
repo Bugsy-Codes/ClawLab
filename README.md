@@ -13,6 +13,12 @@
 2. Open the downloaded file on your phone.
 3. If prompted, allow **Install unknown apps** for your browser.
 4. Tap **Install** and open **ClawLab**.
+5. **Fix: "App was denied access" (Display over other apps — Android 13–16):**
+Android blocks restricted permissions for manually installed APKs by default. To allow the Floating Control Panel:
+    1. Try enabling **Display over other apps** once (or tap **APP INFO** in ClawLab).
+    2. Open **Settings → Apps → ClawLab**.
+    3. Tap the **⋮ (3 dots)** menu in the top-right corner → **Allow restricted settings** (confirm with PIN/fingerprint).
+    4. Go back to **Display over other apps** and toggle **ClawLab** ON.
 
 ---
 
