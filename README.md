@@ -6,7 +6,7 @@
 
 
 
-- [**⬇️ Download Latest APK (GitHub Releases)**]())
+- [**⬇️ Download Latest APK (GitHub Releases)**](https://github.com/Bugsy-Codes/ClawLab/releases/tag/v1.0))
 
 **How to Install (Android):**
 1. Tap the download link above and download the `.apk` file.
