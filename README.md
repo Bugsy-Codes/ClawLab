@@ -6,7 +6,7 @@
 
 
 
-- [**⬇️ Download Latest APK (GitHub Releases)**](https://github.com/YOUR_USERNAME/ClawLab/releases/latest)
+- [**⬇️ Download Latest APK (GitHub Releases)**]([https://github.com/YOUR_USERNAME/ClawLab/releases/latest](https://github.com/Bugsy-Codes/ClawLab/releases/download/v1.0/ClawLab.apk))
 
 **How to Install (Android):**
 1. Tap the download link above and download the `.apk` file.
